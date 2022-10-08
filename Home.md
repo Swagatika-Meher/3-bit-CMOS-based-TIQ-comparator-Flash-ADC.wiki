@@ -14,7 +14,7 @@
 * [Verilog Code](#Verilog-Code)
 * [Makerchip](#Makerchip)
 * [Makerchip Plots](#Makerchip-Plots)
-* [Generating Model for 8:3 Priority Encoder using NgVeri](#Generating-Model-for-8:3-Priority-Encoder-using-NgVeri)
+* [Generating Model for 8:3 Priority Encoder using NgVeri](#Generating-Model-for-8-To-3-Priority-Encoder-using-NgVeri)
 * [Circuit Diagram in eSim](#Circuit-Diagram-in-eSim)
 * [Netlists](#Netlists)
 * [NgSpice Plots](#NgSpice-Plots)
