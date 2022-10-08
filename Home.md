@@ -1,7 +1,7 @@
 # # Mixed Signal Circuit Design and Simulation Marathon
 # 3-bit CMOS based TIQ comparator Flash ADC
 * [Abstract](#Abstract)
-* [Reference Circuit Diagram](#Reference circuit diagram)
+* [Reference Circuit Diagram](#Referencecircuitdiagram)
 * [Circuit Details](#Circuit Details)
 * [TIQ Comparator](#TIQ Comparator)
 * [Truth Table](#Truth Table)
