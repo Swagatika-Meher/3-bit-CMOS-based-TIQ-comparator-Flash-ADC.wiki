@@ -26,3 +26,5 @@ This design describes a 3-bit high-speed and low-power Flash Analog to Digital C
 # Reference Circuit Diagram
 Given attached is the block diagram for TIQ comparator based 3-bit Flash type ADC.
 
+![diagram](https://user-images.githubusercontent.com/114692581/194697017-283623c1-a901-4f7f-9798-6264ac4d1deb.png)
+
