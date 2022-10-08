@@ -1,25 +1,25 @@
 # # Mixed Signal Circuit Design and Simulation Marathon
 # 3-bit CMOS based TIQ comparator Flash ADC
 * [Abstract](#Abstract)
-* [Reference Circuit Diagram](#Referencecircuitdiagram)
-* [Circuit Details](#Circuit Details)
-* [TIQ Comparator](#TIQ Comparator)
-* [Truth Table](#Truth Table)
-* [Designing Steps](#Designing Steps)
-* [Software Used](#Software Used)
+* [Reference Circuit Diagram](#Reference-Circuit-Diagram)
+* [Circuit Details](#Circuit-Details)
+* [TIQ Comparator](#TIQ-Comparator)
+* [Truth Table](#Truth-Table)
+* [Designing Steps](#Designing-Steps)
+* [Software Used](#Software-Used)
   * eSim
   * NgSpice
   * Makerchip
   * Verilator
-* [Verilog Code](#Verilog Code)
+* [Verilog Code](#Verilog-Code)
 * [Makerchip](#Makerchip)
-* [Makerchip Plots](#Makerchip Plots)
-* [Generating Model for 8:3 Priority Encoder using NgVeri](#Generating Model for 8:3 Priority Encoder using NgVeri)
-* [Circuit Diagram in eSim](#Circuit Diagram in eSim)
+* [Makerchip Plots](#Makerchip-Plots)
+* [Generating Model for 8:3 Priority Encoder using NgVeri](#Generating-Model-for-8:3-Priority-Encoder-using-NgVeri)
+* [Circuit Diagram in eSim](#Circuit-Diagram-in-eSim)
 * [Netlists](#Netlists)
-* [NgSpice Plots](#NgSpice Plots)
-* [Steps to run and generate NgVeri Model](#Steps to run and generate NgVeri Model)
-* [Steps to run this project](#Steps to run this project)
+* [NgSpice Plots](#NgSpice-Plots)
+* [Steps to run and generate NgVeri Model](#Steps-to-run-and-generate-NgVeri-Model)
+* [Steps to run this project](#Steps-to-run-this-project)
 * [Author](#Author)
 * [Acknowledgements](#Acknowledgements)
 * [References](#References)
